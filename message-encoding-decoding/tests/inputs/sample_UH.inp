@@ -1,0 +1,139 @@
+5
+EsaDiva_1
+Una diva es valiente, poderosa.
+EsaDiva_2
+Su vida es un jardin lleno de 
+EsaDiva_3
+espinas y rosas. Resurge bailando,
+EsaDiva_4
+con mas fuerza que un huracan.
+S_C
+Sweet Caroline, pam pam pam.
+2
+6 9
+1 1 3 3 2 2 1 5 3 5 4 6 6 4 5 1 5 3
+4 4 
+1 1 3 3 3 1 1 3
+2
+5 3 1 -1 -1 4 -1 -1 9 -1 -1
+8 3 -1 6 5 -1 -1 -1 -1
+llista_missatges
+llista_reixetes
+llista_patrons
+nou_missatge
+Feeling_1
+I've got a feeling, uuh uuh.
+nou_missatge
+Feeling_2
+That tonight's gonna be a good night.
+nm
+Scream_Shout
+I wanna scream, and shout, and let it all out.
+nou_missatge
+Penya_Tigres_1
+La Penya dels Tigres es una serie d'aventures protagonitzada per tres adolescents que tenen una gran facilitat per ficar-se en embolics i resoldre misteris. Una especie de novel.les policiaques amb uns detectius joves i audacos. La costa dels esquelets es el 10e llibre de la saga.
+nm
+Penya_Tigres_2
+La trama d'aquesta col.leccio d'aventures i misteri involucra el lector i el fa particip de les investigacions: per exemple, per descobrir pistes. Tot plegat ajuda a seguir amb atencio la narracio i les il.lustracions, ja que fins i tot els mes petits detalls poden amagar una pista rellevant per avancar en la investigacio del cas. El llibre s'acompanya d'un mapa, un descodificador i una bruixola.
+nm
+Penya_Tigres_1
+Aquest missagte no hauria de guardar_se, ja que hauria de sortir un error.
+nova_reixeta
+8 16
+1 1 1 3 1 5 2 4 3 2 3 3 3 7 4 2 5 1 5 3 5 5 5 6 7 7 8 2 8 3 8 7
+nr
+4 4
+1 1 1 2 2 1 2 2
+nova_reixeta
+6 9
+1 1 2 2 3 5 4 1 5 6 5 1 5 3 3 3 6 4
+nr
+4 2 
+1 1 1 2 
+nou_patro
+10 4 2 -1 -1 -1 9 -1 -1
+np
+7 4 -1 6 -1 -1 10 -1 -1
+esborra_missatge S_C
+esborra_missatge EsaDiva_5
+em EsaDiva_4
+lm
+lr
+lp
+codifica_amb_reixeta 2
+
+codifica_amb_reixeta 2
+Nosaltres som l'Uriel i l'Hugo
+codifica_amb_reixeta 10
+Aquesta reixeta no hauria de deixar, no existeix
+cr 4
+Som estudiants del curs de intel.igencia artificial
+codifica_amb_reixeta_guardat EsaDiva_1 2
+crg Feeling_2 4
+crg Feeling_1 1
+crg Penya_Tigres_1 1
+crg Penya_Tigres_2 0
+codifica_amb_reixeta_guardat Penya_Tigres_2 3
+crg Feeling_3 1
+crg EsaDiva_2 2
+crg Scream_Shout 4
+crg EsaDiva_3 2
+decodifica_amb_reixeta 2
+Nmo lst sla'rseoUgroll 'i e iH u
+decodifica_amb_reixeta 4
+Sotsm  desdituanelnt celurdes  i.iifgeicnc aiartia  l           
+dr 6
+No existeix la reixeta 6
+dr 3
+Aquest missatge no es de la mida corresponent
+dr 2
+
+dr 2
+Uvnad ieal ivsa esna,d et.e proo
+dr 4
+Th'sat g tigonhtonodna n ba e goig  ht  .       
+dr 1
+L edase lse erPieses  Tnyia udgn' raari v perttzarnetosdtaaurge  aopdsneonn l qeu funascceia  tenetlginrtseaa  ctia re mbrpee-sosler  foilecdinsr siens .poecvmei liUenstae. l dereestuq iupenus so lsjd eaicmiotvbeea cseso ssi.tqa u ea ldLeaud aeltcssco  adee. sle  l   el ai bl r1 s ea 0 g
+dr 1
+I.,a'  vf  uu e  e he lgoit u nu  gh
+decodifica_amb_reixeta 3
+Laae verintt ia nravcomloatulrue .dc'asrl eaci c eiomlq duei'sst ilpenverepc earxtoetmrpi stcilgii eela,pc  dioepe lnr esfas :   ud edaat ssen. ccoiTob ora tslei ra pg pulneirgarat ri astajmebaec i fmeisos trp ieat iclnsi tieoss i  ntsd,ot etja al q.leuluslvl sanent   lunapo aidn e ppevrni eam ssattava igrenaallgacearrcyi oa dedl scliodedbilfr 'ueni c acs.masa'dapacorom,  paEl nu ni   u      n     a    b  r      u i xo                l  a.     
+dr 4
+I amwa, nnsca reanndd  lsht,ou aett. i  t l alou
+codifica_amb_patro 2 15
+
+codifica_amb_patro 2 0
+Aixo no es una mida de bloc valida
+codifica_amb_patro 2 15
+Al despertar Gregorio Samsa una man~ana, tras un suen~o intranquilo, se encontro' en su cama convertido en un monstruoso insecto.
+cp 0 20
+Hauria de sortir error, el patro no existeix
+cp 3 25
+Som l'Uriel i l'Hugo de la UPC
+cp 4 32
+We hope we will get a good grade in the second semester
+codifica_amb_patro_guardat Feeling_2 1 31
+codifica_amb_patro_guardat Feeling_2 5 10
+cpg EsaDiva_5 4 32
+cpg EsaDiva_3 4 64
+cpg Penya_Tigres_1 1 42
+cpg Penya_Tigres_2 2 37
+cpg EsaDiva_2 3 7
+decodifica_amb_patro 3 25
+
+decodifica_amb_patro 3 -1
+Aixo no es una mida de bloc valida
+decodifica_amb_patro 3 25
+]sv"v1_|siu$r$u+Qypq*no"vk$^RM
+decodifica_amb_patro 4 32
+^i*ouwl$"l'{spv'ml{$k$qvuk'nxhki'mx'zol$}ljsxh*zktlw~i|
+dp 1 31
+Ykju$ytsnlmw0v)jxqwd)en!e%lpsi%slpix3
+dp 4 64 
+lwzpthz$$'ys}e}5&Ylw vql&ihprhuhy3
+dp 1 42
+Qd)Qis~f%ijo|#]lpunv)h|!ysf!wjwji%i(e{joxzwh|!twtyfltqrw$dmd)snu)uvjx!eitmixhfryx!uzj#}frjs%zsf#pujq)ijfroruey%qiw%gmhfs1xj!is%hvcsqnhx%n#{h|rug{h)prtxjwjw3%Vrf%fwujdmj%gn!rt{jq3qh|#yrullljt~fw%fnf%zow%ifxjhumzx#spzjx%n%fxmdlr|1)Oj#lpwyf!hjqt$jxryjqfxx%h|!iq%65j%oulkun#mh)oj!wflb2
+dp 2 37
+Td(|xdud(i/iwxm{zd(kwo6omhkqu#l*i{mvz}um{&l(pqx|mxl(qtywt}fzd(jt(rhkwww(q&mo(ng#xdzyqkos(lk#tm{#qq~j{|ojifqtv{@(smz&h!huutm2#xmx#lm{fweznz(vl{wmx6(Zww(xrhod|%ir{gi(g#{moxqu(fuj&d|hvhqw&td(vguzdknw(o#tmy#qt6o}v|wikorvv4%ri&yxm(llvv(n(|uw(mrv(umv(smyq|y#lh|ftty(swlkq(dufoix#}vg#xq{wi#zjttkyiq|%xmx(d~itfiu(jv(rd(qtym{|lodknw(jht#kf{6&Mo(trljum%{/gfwuvdv"i#l*}s(ugsi/(zv(jmvkwjlnlkflwx#q({qi(ju}l!tti4
+fi
+

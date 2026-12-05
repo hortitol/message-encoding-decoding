@@ -1,0 +1,202 @@
+#llista_missatges
+EsaDiva_1
+"Una diva es valiente, poderosa."
+EsaDiva_2
+"Su vida es un jardin lleno de "
+EsaDiva_3
+"espinas y rosas. Resurge bailando,"
+EsaDiva_4
+"con mas fuerza que un huracan."
+S_C
+"Sweet Caroline, pam pam pam."
+#llista_reixetes
+Reixeta 1:
+6 9
+(1,1) (1,5) (2,2) (3,3) (3,5) (4,6) (5,1) (5,3) (6,4) 
+(1,4) (2,1) (2,3) (3,6) (4,3) (4,5) (5,2) (6,1) (6,5) 
+(1,3) (2,4) (2,6) (3,1) (4,2) (4,4) (5,5) (6,2) (6,6) 
+(1,2) (1,6) (2,5) (3,2) (3,4) (4,1) (5,4) (5,6) (6,3) 
+Reixeta 2:
+4 4
+(1,1) (1,3) (3,1) (3,3) 
+(2,1) (2,3) (4,1) (4,3) 
+(2,2) (2,4) (4,2) (4,4) 
+(1,2) (1,4) (3,2) (3,4) 
+#llista_patrons
+Patró 1:
+(5(3(1()())(4()()))(9()()))
+Patró 2:
+(8(3()(6(5()())()))())
+#nou_missatge Feeling_1
+6
+#nou_missatge Feeling_2
+7
+#nm Scream_Shout
+8
+#nou_missatge Penya_Tigres_1
+9
+#nm Penya_Tigres_2
+10
+#nm Penya_Tigres_1
+error: ja existeix un missatge amb aquest identificador
+#nova_reixeta
+3
+#nr
+4
+#nova_reixeta
+error: la reixeta amb els seus girs no cobreix totes les posicions
+#nr
+error: dimensions incorrectes de la reixeta
+#nou_patro
+3
+#np
+4
+#esborra_missatge S_C
+9
+#esborra_missatge EsaDiva_5
+error: el missatge no existeix
+#em EsaDiva_4
+8
+#lm
+EsaDiva_1
+"Una diva es valiente, poderosa."
+EsaDiva_2
+"Su vida es un jardin lleno de "
+EsaDiva_3
+"espinas y rosas. Resurge bailando,"
+Feeling_1
+"I've got a feeling, uuh uuh."
+Feeling_2
+"That tonight's gonna be a good night."
+Penya_Tigres_1
+"La Penya dels Tigres es una serie d'aventures protagonitzada per tres adolescents que tenen una gran facilitat per ficar-se en embolics i resoldre misteris. Una especie de novel.les policiaques amb uns detectius joves i audacos. La costa dels esquelets es el 10e llibre de la saga."
+Penya_Tigres_2
+"La trama d'aquesta col.leccio d'aventures i misteri involucra el lector i el fa particip de les investigacions: per exemple, per descobrir pistes. Tot plegat ajuda a seguir amb atencio la narracio i les il.lustracions, ja que fins i tot els mes petits detalls poden amagar una pista rellevant per avancar en la investigacio del cas. El llibre s'acompanya d'un mapa, un descodificador i una bruixola."
+Scream_Shout
+"I wanna scream, and shout, and let it all out."
+#lr
+Reixeta 1:
+6 9
+(1,1) (1,5) (2,2) (3,3) (3,5) (4,6) (5,1) (5,3) (6,4) 
+(1,4) (2,1) (2,3) (3,6) (4,3) (4,5) (5,2) (6,1) (6,5) 
+(1,3) (2,4) (2,6) (3,1) (4,2) (4,4) (5,5) (6,2) (6,6) 
+(1,2) (1,6) (2,5) (3,2) (3,4) (4,1) (5,4) (5,6) (6,3) 
+Reixeta 2:
+4 4
+(1,1) (1,3) (3,1) (3,3) 
+(2,1) (2,3) (4,1) (4,3) 
+(2,2) (2,4) (4,2) (4,4) 
+(1,2) (1,4) (3,2) (3,4) 
+Reixeta 3:
+8 16
+(1,1) (1,3) (1,5) (2,4) (3,2) (3,3) (3,7) (4,2) (5,1) (5,3) (5,5) (5,6) (7,7) (8,2) (8,3) (8,7) 
+(2,3) (2,7) (2,8) (3,5) (4,1) (4,5) (5,2) (6,1) (6,3) (6,5) (6,8) (7,3) (7,4) (7,8) (8,1) (8,5) 
+(1,2) (1,6) (1,7) (2,2) (4,3) (4,4) (4,6) (4,8) (5,7) (6,2) (6,6) (6,7) (7,5) (8,4) (8,6) (8,8) 
+(1,4) (1,8) (2,1) (2,5) (2,6) (3,1) (3,4) (3,6) (3,8) (4,7) (5,4) (5,8) (6,4) (7,1) (7,2) (7,6) 
+Reixeta 4:
+4 4
+(1,1) (1,2) (2,1) (2,2) 
+(3,1) (3,2) (4,1) (4,2) 
+(3,3) (3,4) (4,3) (4,4) 
+(1,3) (1,4) (2,3) (2,4) 
+#lp
+Patró 1:
+(5(3(1()())(4()()))(9()()))
+Patró 2:
+(8(3()(6(5()())()))())
+Patró 3:
+(10(4(2()())())(9()()))
+Patró 4:
+(7(4()(6()()))(10()()))
+#codifica_amb_reixeta 2
+""
+#codifica_amb_reixeta 2
+"Nmo lst sla'rseoUgroll 'i e iH u"
+#codifica_amb_reixeta 10
+error: la reixeta no existeix
+#cr 4
+"Sotsm  desdituanelnt celurdes  i.iifgeicnc aiartia  l           "
+#codifica_amb_reixeta_guardat EsaDiva_1 2
+"Uvnad ieal ivsa esna,d et.e proo"
+#crg Feeling_2 4
+"Th'sat g tigonhtonodna n ba e goig  ht  .       "
+#crg Feeling_1 1
+"I.,a'  vf  uu e  e he lgoit u nu  gh"
+#crg Penya_Tigres_1 1
+"L edase lse erPieses  Tnyia udgn' raari v perttzarnetosdtaaurge  aopdsneonn l qeu funascceia  tenetlginrtseaa  ctia re mbrpee-sosler  foilecdinsr siens .poecvmei liUenstae. l dereestuq iupenus so lsjd eaicmiotvbeea cseso ssi.tqa u ea ldLeaud aeltcssco  adee. sle  l   el ai bl r1 s ea 0 g"
+#crg Penya_Tigres_2 0
+error: la reixeta no existeix
+#codifica_amb_reixeta_guardat Penya_Tigres_2 3
+"Laae verintt ia nravcomloatulrue .dc'asrl eaci c eiomlq duei'sst ilpenverepc earxtoetmrpi stcilgii eela,pc  dioepe lnr esfas :   ud edaat ssen. ccoiTob ora tslei ra pg pulneirgarat ri astajmebaec i fmeisos trp ieat iclnsi tieoss i  ntsd,ot etja al q.leuluslvl sanent   lunapo aidn e ppevrni eam ssattava igrenaallgacearrcyi oa dedl scliodedbilfr 'ueni c acs.masa'dapacorom,  paEl nu ni   u      n     a    b  r      u i xo                l  a.     "
+#crg Feeling_3 1
+error: el missatge no existeix
+#crg EsaDiva_2 2
+"Snu ieds jvaa  ured  nloi n l ed"
+#crg Scream_Shout 4
+"I amwa, nnsca reanndd  lsht,ou aett. i  t l alou"
+#crg EsaDiva_3 2
+"essanya psi.sr o lRau rbensdgaeio ,             "
+#decodifica_amb_reixeta 2
+"Nosaltres som l'Uriel i l'Hugo  "
+#decodifica_amb_reixeta 4
+"Som estudiants del curs de intel.igencia artificial             "
+#dr 6
+error: la reixeta no existeix
+#dr 3
+error: la mida del missatge és inadeqüada per a la reixeta
+#dr 2
+""
+#dr 2
+"Una diva es valiente, poderosa. "
+#dr 4
+"That tonight's gonna be a good night.           "
+#dr 1
+"La Penya dels Tigres es una serie d'aventures protagonitzada per tres adolescents que tenen una gran facilitat per ficar-se en embolics i resoldre misteris. Una especie de novel.les policiaques amb uns detectius joves i audacos. La costa dels esquelets es el 10e llibre de la saga.       "
+#dr 1
+"I've got a feeling, uuh uuh.        "
+#decodifica_amb_reixeta 3
+"La trama d'aquesta col.leccio d'aventures i misteri involucra el lector i el fa particip de les investigacions: per exemple, per descobrir pistes. Tot plegat ajuda a seguir amb atencio la narracio i les il.lustracions, ja que fins i tot els mes petits detalls poden amagar una pista rellevant per avancar en la investigacio del cas. El llibre s'acompanya d'un mapa, un descodificador i una bruixola.                                                 "
+#dr 4
+"I wanna scream, and shout, and let it all out.  "
+#codifica_amb_patro 2 15
+""
+#codifica_amb_patro 2 0
+""
+#codifica_amb_patro 2 15
+"Io(lkvxhzyiz&Jzmjwzor(Vir{i&xvi#uit"iqi1(|xd{(xv(yxmq't(qtwziqy}oow/(xm(kqkwq|zu*(hv%{}&fiud(kuq~hzyqlu#mv#}v&pwq{yz}uvw(lv{kf|r6"
+#cp 0 20
+error: el patró no existeix
+#cp 3 25
+"]sv"v1_|siu$r$u+Qypq*no"vk$^RM"
+#cp 4 32
+"^i*ouwl$"l'{spv'ml{$k$qvuk'nxhki'mx'zol$}ljsxh*zktlw~i|"
+#codifica_amb_patro_guardat Feeling_2 1 31
+"Ykju$ytsnlmw0v)jxqwd)en!e%lpsi%slpix3"
+#codifica_amb_patro_guardat Feeling_2 5 10
+error: el patró no existeix
+#cpg EsaDiva_5 4 32
+error: el missatge no existeix
+#cpg EsaDiva_3 4 64
+"lwzpthz$$'ys}e}5&Ylw vql&ihprhuhy3"
+#cpg Penya_Tigres_1 1 42
+"Qd)Qis~f%ijo|#]lpunv)h|!ysf!wjwji%i(e{joxzwh|!twtyfltqrw$dmd)snu)uvjx!eitmixhfryx!uzj#}frjs%zsf#pujq)ijfroruey%qiw%gmhfs1xj!is%hvcsqnhx%n#{h|rug{h)prtxjwjw3%Vrf%fwujdmj%gn!rt{jq3qh|#yrullljt~fw%fnf%zow%ifxjhumzx#spzjx%n%fxmdlr|1)Oj#lpwyf!hjqt$jxryjqfxx%h|!iq%65j%oulkun#mh)oj!wflb2"
+#cpg Penya_Tigres_2 2 37
+"Td(|xdud(i/iwxm{zd(kwo6omhkqu#l*i{mvz}um{&l(pqx|mxl(qtywt}fzd(jt(rhkwww(q&mo(ng#xdzyqkos(lk#tm{#qq~j{|ojifqtv{@(smz&h!huutm2#xmx#lm{fweznz(vl{wmx6(Zww(xrhod|%ir{gi(g#{moxqu(fuj&d|hvhqw&td(vguzdknw(o#tmy#qt6o}v|wikorvv4%ri&yxm(llvv(n(|uw(mrv(umv(smyq|y#lh|ftty(swlkq(dufoix#}vg#xq{wi#zjttkyiq|%xmx(d~itfiu(jv(rd(qtym{|lodknw(jht#kf{6&Mo(trljum%{/gfwuvdv"i#l*}s(ugsi/(zv(jmvkwjlnlkflwx#q({qi(ju}l!tti4"
+#cpg EsaDiva_2 3 7
+"]y)xsnk*i|" x*te{fsx*vpnpy*no$"
+#decodifica_amb_patro 3 25
+""
+#decodifica_amb_patro 3 -1
+""
+#decodifica_amb_patro 3 25
+"Som l'Uriel i l'Hugo de la UPC"
+#decodifica_amb_patro 4 32
+"We hope we will get a good grade in the second semester"
+#dp 1 31
+"That tonight's gonna be a good night."
+#dp 4 64
+"espinas y rosas. Resurge bailando,"
+#dp 1 42
+"La Penya dels Tigres es una serie d'aventures protagonitzada per tres adolescents que tenen una gran facilitat per ficar-se en embolics i resoldre misteris. Una especie de novel.les policiaques amb uns detectius joves i audacos. La costa dels esquelets es el 10e llibre de la saga."
+#dp 2 37
+"La trama d'aquesta col.leccio d'aventures i misteri involucra el lector i el fa particip de les investigacions: per exemple, per descobrir pistes. Tot plegat ajuda a seguir amb atencio la narracio i les il.lustracions, ja que fins i tot els mes petits detalls poden amagar una pista rellevant per avancar en la investigacio del cas. El llibre s'acompanya d'un mapa, un descodificador i una bruixola."
