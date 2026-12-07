@@ -17,7 +17,7 @@ The program also provides functionality to store, list and delete messages, as w
 
 ## Authors
 
-- **Uriel Gil Palma**
+- [**Uriel Gil Palma**](https://github.com/urielopp)
 - **Hugo Ortí Toledo**
 
 ## Repository Structure
